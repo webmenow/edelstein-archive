@@ -4,7 +4,7 @@ date: '2015-11-28T23:59:00'
 id: 15555
 original_url: https://g-edelstein.livejournal.com/15555.html
 permalink: /15555.html
-slug: eshliman-yakunin-letter
+slug: eshliman-yakunin-letter-part1
 summary: Исполнилось пятьдесят лет со дня отправки исторического открытого письма
   священников Эшлимана и Якунина Патриарху Алексию.
 tags:

@@ -4,7 +4,7 @@ date: '2022-02-13T20:50:00'
 id: 18553
 original_url: https://g-edelstein.livejournal.com/18553.html
 permalink: /18553.html
-slug: russia-and-sovdepia
+slug: russia-and-sovdepia-2022
 summary: Автор призывает различать историческую Россию и современную Совдепию, опираясь
   на труды философа Ивана Ильина.
 tags:
