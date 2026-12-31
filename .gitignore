@@ -8,8 +8,9 @@ resources/
 .env
 .env.*
 
-# Логи и временные файлы
+# Логи, кэш Python и временные файлы
 *.log
 sync.log
 .DS_Store
-.env
+__pycache__/
+*.py[cod]
