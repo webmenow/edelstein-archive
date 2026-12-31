@@ -28,10 +28,12 @@
         {{ $ruDate = replace $ruDate "December" "декабря" }}
         <time>{{ $ruDate }}</time>
         {{ with .Params.original_url }}
-          <span>•</span>
-          <a href="{{ . }}" target="_blank" rel="noopener" class="text-gray-400 hover:text-gray-600 transition-colors underline decoration-dotted">
-            Оригинал в LiveJournal ↗
-          </a>
+          {{ if findRE "^https?://" . }}
+            <span>•</span>
+            <a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-gray-600 transition-colors underline decoration-dotted">
+              Оригинал в LiveJournal ↗
+            </a>
+          {{ end }}
         {{ end }}
       </div>
       {{ with .Params.tags }}
