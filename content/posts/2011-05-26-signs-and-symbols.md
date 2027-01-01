@@ -1,4 +1,5 @@
----aliases:
+---
+aliases:
 - /2058.html
 date: '2011-05-26T14:48:00'
 id: 2058

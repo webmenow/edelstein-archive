@@ -1,4 +1,5 @@
----aliases:
+---
+aliases:
 - /7396.html
 date: '2012-09-04T21:56:00'
 id: 7396
